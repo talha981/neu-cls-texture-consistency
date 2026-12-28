@@ -1,0 +1,233 @@
+{
+  "H1": {
+    "C_minus_B": {
+      "difference": -0.017035338638837178,
+      "per_seed": [
+        0.09081282903411697,
+        -0.12625475658754448,
+        -0.015664088363084028
+      ],
+      "ci95": [
+        -0.029896895247267307,
+        -0.003175618470338409
+      ],
+      "supported": false
+    },
+    "C_minus_A": {
+      "difference": 0.04093262694984762,
+      "per_seed": [
+        0.08902588552198437,
+        -0.026507606506307457,
+        0.06027960183386594
+      ],
+      "ci95": [
+        0.030465134566129867,
+        0.05201507404926954
+      ],
+      "supported": false
+    }
+  },
+  "H2": {
+    "difference": 0.0,
+    "per_seed": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "verdict": "preserved"
+  },
+  "H3": {
+    "note": "supporting evidence only; always read with absolute accuracy",
+    "A": {
+      "clean_accuracy": 1.0,
+      "suppressed_accuracy": 0.3962962962962963,
+      "relative_accuracy": 0.3962962962962963
+    },
+    "B": {
+      "clean_accuracy": 1.0,
+      "suppressed_accuracy": 0.43456790123456795,
+      "relative_accuracy": 0.43456790123456795
+    },
+    "C": {
+      "clean_accuracy": 1.0,
+      "suppressed_accuracy": 0.43456790123456795,
+      "relative_accuracy": 0.43456790123456795
+    },
+    "C2": {
+      "clean_accuracy": 1.0,
+      "suppressed_accuracy": 0.43580246913580245,
+      "relative_accuracy": 0.43580246913580245
+    },
+    "D": {
+      "clean_accuracy": 1.0,
+      "suppressed_accuracy": 0.617283950617284,
+      "relative_accuracy": 0.617283950617284
+    }
+  },
+  "H4": {
+    "crazing": {
+      "C_minus_A": {
+        "difference": 0.0,
+        "per_seed": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "drop_over_5pp": false
+      },
+      "C_minus_B": {
+        "difference": 0.0,
+        "per_seed": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "drop_over_5pp": false
+      }
+    },
+    "inclusion": {
+      "C_minus_A": {
+        "difference": 0.0,
+        "per_seed": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "drop_over_5pp": false
+      },
+      "C_minus_B": {
+        "difference": 0.0,
+        "per_seed": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "drop_over_5pp": false
+      }
+    },
+    "patches": {
+      "C_minus_A": {
+        "difference": 0.0,
+        "per_seed": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "drop_over_5pp": false
+      },
+      "C_minus_B": {
+        "difference": 0.0,
+        "per_seed": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "drop_over_5pp": false
+      }
+    },
+    "pitted_surface": {
+      "C_minus_A": {
+        "difference": 0.0,
+        "per_seed": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "drop_over_5pp": false
+      },
+      "C_minus_B": {
+        "difference": 0.0,
+        "per_seed": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "drop_over_5pp": false
+      }
+    },
+    "rolled_in_scale": {
+      "C_minus_A": {
+        "difference": 0.0,
+        "per_seed": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "drop_over_5pp": false
+      },
+      "C_minus_B": {
+        "difference": 0.0,
+        "per_seed": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "drop_over_5pp": false
+      }
+    },
+    "scratches": {
+      "C_minus_A": {
+        "difference": 0.0,
+        "per_seed": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "drop_over_5pp": false
+      },
+      "C_minus_B": {
+        "difference": 0.0,
+        "per_seed": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "drop_over_5pp": false
+      }
+    }
+  },
+  "C_vs_C2": {
+    "noise_macro_f1": {
+      "difference": -0.026544976516397645,
+      "per_seed": [
+        0.08162764673272688,
+        -0.17556674853676463,
+        0.014304172254844816
+      ],
+      "ci95": [
+        -0.039233695540685086,
+        -0.012796838494202744
+      ]
+    },
+    "clean_accuracy": {
+      "difference": 0.0,
+      "per_seed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "C_vs_D": {
+    "noise_macro_f1": {
+      "difference": -0.08051785974444696,
+      "per_seed": [
+        0.02270811480767132,
+        -0.2737367038302529,
+        0.009475009789240707
+      ],
+      "ci95": [
+        -0.10008657663385401,
+        -0.06013339525817074
+      ]
+    }
+  }
+}
