@@ -1,0 +1,53 @@
+# Settings shared by every condition.
+# Changing anything under data/train/filter/augmix creates NEW run folders (old runs are kept).
+# Changing anything under eval/select never requires retraining.
+
+data:
+  root: data/NEU-CLS
+  manifest: manifests/split.csv
+  split_seed: 2026
+  phash_threshold: 6
+
+train:
+  image_size: 224
+  batch_size: 16        # original images per step; paired/AugMix views are on top of this
+  epochs: 30            # fix after the pilot
+  lr: 0.001
+  momentum: 0.9
+  weight_decay: 0.0001
+  weights: IMAGENET1K_V1
+
+runtime:                # speed/safety only, not part of the run identity
+  threads: 4
+  num_workers: 0
+  save_every_steps: 10  # mid-epoch checkpoint interval
+
+filter: null            # written by `python -m neu.filter_select` to results/selected_filter.yaml
+filter_grid:
+  # Original grid (d=5, sigma_color 25/50/75) all failed the 5-pp rule on validation data
+  # (rolled-in scale recall fell to 0). Extended with milder settings BEFORE any B/C/C2 training
+  # and without looking at test data; the original points stay in the grid as evidence.
+  d: [3, 5]
+  sigma_color: [5, 10, 15, 25, 50, 75]
+  sigma_space: [1, 2, 50]
+  max_recall_drop: 0.05
+
+augmix: {severity: 3, width: 3, max_depth: 3, js_weight: 12.0}
+
+experiments:
+  seeds: [42, 43, 44]
+  lambdas: [0.1, 0.5, 1.0]
+
+select:
+  lambda_preference: [0.5, 0.1, 1.0]   # tie-break order (moderate first)
+
+eval:
+  noise_seed: 123
+  gaussian_sigma: [0.08, 0.12, 0.18]   # ImageNet-C severities 1-3
+  shot_photons: [60, 25, 12]
+  brightness_shift: [0.1, 0.2, 0.3]
+  contrast_factor: [0.4, 0.3, 0.2]
+  suppression: {d: 12, sigma_color: 170, sigma_space: 75}   # Burgert et al. diagnostic
+  bootstrap_samples: 10000
+  bootstrap_seed: 7
+  clean_tolerance: 0.01

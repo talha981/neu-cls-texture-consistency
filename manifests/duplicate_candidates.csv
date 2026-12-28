@@ -1,0 +1,10 @@
+pair,file_a,file_b,distance,exact,confirmed
+pair_0000.png,In_125.bmp,In_88.bmp,8,no,no
+pair_0001.png,In_187.bmp,Pa_140.bmp,10,no,no
+pair_0002.png,In_188.bmp,In_210.bmp,8,no,yes
+pair_0003.png,In_210.bmp,In_242.bmp,10,no,no
+pair_0004.png,Pa_101.bmp,Pa_105.bmp,0,yes,yes
+pair_0005.png,Pa_103.bmp,Pa_80.bmp,10,no,yes
+pair_0006.png,PS_154.bmp,Sc_127.bmp,10,no,no
+pair_0007.png,PS_171.bmp,PS_292.bmp,8,no,yes
+pair_0008.png,Sc_112.bmp,Sc_22.bmp,10,no,no
