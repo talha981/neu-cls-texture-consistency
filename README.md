@@ -27,7 +27,7 @@ To rerun it: `pip install notebook`, then `jupyter notebook notebooks/results.ip
 ## Seed study with 20 new seeds
 
 C minus B in noise macro-F1 was +0.030 (95% interval -0.012 to +0.072):
-no evidence of a difference. Details in [`seed_study/RESULTS.md`](seed_study/RESULTS.md); comparison with the Part 1 plan in [`PART1_COMPARISON.md`](PART1_COMPARISON.md).
+no evidence of a difference. Details in [`seed_study/RESULTS.md`](seed_study/RESULTS.md).
 
 ## How to run and test (Windows PowerShell)
 
@@ -64,7 +64,8 @@ Expected: `6 passed`. This needs no data and no model.
 
 ### 3. Add the data
 
-The dataset is included in this repository as `neu-cls.zip` (in the project root, next to this README).
+The dataset is included in this repository as `neu-cls.zip` (in the project root, next to this README),
+so you do not need to download anything from the internet for it.
 NEU-CLS (1,800 grayscale 200×200 BMP files, 300 per class) is by
 Kechen Song and Yunhui Yan, Northeastern University.
 
@@ -75,10 +76,8 @@ python -m neu.get_data neu-cls.zip
 ```
 
 Expected: `1800 images verified`. The script compares every image with the checksums in
-`manifests/images.csv`. It also accepts the original `.rar` or an unpacked folder.
-The original files are on the [NEU surface defect database page](https://faculty.neu.edu.cn/songkechen/zh_CN/zdylm/263270/list/index.htm)
-([Google Drive](https://drive.google.com/open?id=1NGlXT9sIaQpyxUoT6MLKm1Pr6x8oxOvc),
-[Baidu Pan](https://pan.baidu.com/s/1l_RjTP7aTwr57ahcwelTpA)); use NEU-CLS, not NEU-DET or NEU-CLS-64.
+`manifests/images.csv`.
+Source: [NEU surface defect database](https://faculty.neu.edu.cn/songkechen/zh_CN/zdylm/263270/list/index.htm).
 
 Please cite: K. Song and Y. Yan, "A noise robust method based on completed local binary patterns for
 hot-rolled steel strip surface defects," Applied Surface Science, vol. 285, pp. 858-864, 2013.
